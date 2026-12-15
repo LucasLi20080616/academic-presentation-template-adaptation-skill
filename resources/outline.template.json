@@ -1,0 +1,41 @@
+{
+  "deck": {
+    "title": "论文标题（示例）",
+    "subtitle": "作者 / 单位",
+    "audience": "同行研究者",
+    "duration_min": 10,
+    "slide_count_max": 10
+  },
+  "slides": [
+    {
+      "id": "slide-1",
+      "type": "title",
+      "title": "论文标题",
+      "claim": "",
+      "bullets": [],
+      "figure_refs": [],
+      "image_path": null,
+      "notes": "开场：一句话点出本文要解决的问题，以及为什么听众该关心。"
+    },
+    {
+      "id": "slide-2",
+      "type": "content",
+      "title": "研究问题与缺口",
+      "claim": "现有方法在 X 上受限于 Y",
+      "bullets": ["已有工作 A 的问题", "本文要解决的 RQ"],
+      "figure_refs": ["§1 Introduction"],
+      "image_path": null,
+      "notes": "从上一页背景过渡到 gap，再点出本文 RQ。"
+    },
+    {
+      "id": "slide-3",
+      "type": "evidence",
+      "title": "关键结果",
+      "claim": "本文方法把误差降到 4.2%",
+      "bullets": ["7.1% -> 4.2%（n=120）"],
+      "figure_refs": ["[重绘] Fig. 3"],
+      "image_path": null,
+      "notes": "强调核心数字，若被问补充五次重复实验标准差 0.3%，见 §4.2。"
+    }
+  ]
+}

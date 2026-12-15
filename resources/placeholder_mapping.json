@@ -1,0 +1,16 @@
+{
+  "master_index": 0,
+  "note": "把页型映射到模板版式（优先按 name 匹配，回退按 index），并指定 title/body/picture 占位符 idx。正式运行时按 template_inspect.py 的实际报告调整。",
+  "layout_selector": {
+    "title": {"name": "Title Slide", "index": 0},
+    "section": {"name": "Section Header", "index": 1},
+    "content": {"name": "Title and Content", "index": 2},
+    "evidence": {"name": "Title and Content", "index": 2},
+    "conclusion": {"name": "Title and Content", "index": 2}
+  },
+  "placeholder_map": {
+    "title_idx": 0,
+    "body_idx": 1,
+    "picture_idx": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "页级证据映射 evidence_map.json",
+  "type": "object",
+  "required": ["case_id", "paper", "pages"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "paper": {
+      "type": "object",
+      "properties": {
+        "title": {"type": "string"},
+        "authors": {"type": "string"},
+        "venue": {"type": "string"},
+        "year": {"type": "string"},
+        "doi": {"type": "string"}
+      }
+    },
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slide_id", "claim", "source"],
+        "properties": {
+          "slide_id": {"type": "string"},
+          "claim": {"type": "string"},
+          "source": {
+            "type": "object",
+            "properties": {
+              "figure": {"type": ["string", "null"]},
+              "table": {"type": ["string", "null"]},
+              "equation": {"type": ["string", "null"]},
+              "section": {"type": "string"},
+              "page": {"type": ["integer", "null"]}
+            }
+          },
+          "quote": {"type": "string"},
+          "numbers_verbatim": {"type": "array", "items": {"type": "string"}},
+          "ref_consistent": {"type": "boolean"},
+          "uncertainty": {"type": "string"}
+        }
+      }
+    }
+  }
+}
